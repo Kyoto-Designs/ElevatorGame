@@ -64,7 +64,7 @@ targets:
         UIApplicationSceneManifest:
           UIApplicationSupportsMultipleScenes: false
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
-        UIUserInterfaceStyle: Dark
+        UIUserInterfaceStyle: Light
         NSFaceIDUsageDescription: "Desbloquear o Sonha"
         CFBundleURLTypes:
           - CFBundleURLName: com.kyoto.sonha
@@ -72,10 +72,31 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.kyoto.sonha
-        MARKETING_VERSION: "1.0"
-        CURRENT_PROJECT_VERSION: "1"
+        MARKETING_VERSION: "2.0"
+        CURRENT_PROJECT_VERSION: "2"
         SWIFT_VERSION: "5.0"
         TARGETED_DEVICE_FAMILY: "1"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ENABLE_USER_SCRIPT_SANDBOXING: NO
         SWIFT_OPTIMIZATION_LEVEL: "-O"
+    dependencies:
+      - target: SonhaWidget
+        embed: true
+  SonhaWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: SonhaWidget
+    info:
+      path: SonhaWidget/Info.plist
+      properties:
+        CFBundleDisplayName: Sonha
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kyoto.sonha.widget
+        MARKETING_VERSION: "2.0"
+        CURRENT_PROJECT_VERSION: "2"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
