@@ -9,3 +9,9 @@ Cuidado: às vezes um monstro vem logo atrás de um humano...
 - ▶️ Jogar: https://elevator-game.lembre-pan.workers.dev/
 - Controles: ESPAÇO/C = CLOSE · O = OPEN · botões na tela (mobile)
 - Áudio sintetizado, flicker, fog, jumpscare, 3 vidas
+
+## v3 — walk cycles
+- 12 personagens com animação de andar (8 frames cada: pernas alternando, braços balançando, bob/sway)
+- GIF de cada um andando + vídeo todos um por um em `walk/`
+- Botões OPEN/CLOSE gigantes; no celular painel vira barra inferior grande
+- Jogar: https://elevator-game.lembre-pan.workers.dev/
